@@ -1,0 +1,615 @@
+{
+  "timestamp": "2026-12-14-00",
+  "date": "2026-12-14",
+  "slot": "00",
+  "generated": "2026-12-14T03:01:17.364Z",
+  "count": 100,
+  "sources": [
+    "X",
+    "Wiki",
+    "TikTok",
+    "HN"
+  ],
+  "trends": [
+    {
+      "keyword": "Packers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Packers"
+    },
+    {
+      "keyword": "Keon Coleman",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Keon%20Coleman"
+    },
+    {
+      "keyword": "Giants",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Giants"
+    },
+    {
+      "keyword": "Rams",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rams"
+    },
+    {
+      "keyword": "Raiders",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Raiders"
+    },
+    {
+      "keyword": "Chargers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Chargers"
+    },
+    {
+      "keyword": "#PriceIsRightLive",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23PriceIsRightLive"
+    },
+    {
+      "keyword": "Seahawks",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Seahawks"
+    },
+    {
+      "keyword": "#BillsMafia",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23BillsMafia"
+    },
+    {
+      "keyword": "#GoPackGo",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23GoPackGo"
+    },
+    {
+      "keyword": "#FTTB",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23FTTB"
+    },
+    {
+      "keyword": "Green Bay",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Green%20Bay"
+    },
+    {
+      "keyword": "Mike McDaniel",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mike%20McDaniel"
+    },
+    {
+      "keyword": "James Cook",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=James%20Cook"
+    },
+    {
+      "keyword": "#BUFvsGB",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23BUFvsGB"
+    },
+    {
+      "keyword": "Chiefs",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Chiefs"
+    },
+    {
+      "keyword": "Cisse",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cisse"
+    },
+    {
+      "keyword": "Joseph",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Joseph"
+    },
+    {
+      "keyword": "Mahomes",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mahomes"
+    },
+    {
+      "keyword": "Jets",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jets"
+    },
+    {
+      "keyword": "Sam Darnold",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Sam%20Darnold"
+    },
+    {
+      "keyword": "Bengals",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bengals"
+    },
+    {
+      "keyword": "Stafford",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Stafford"
+    },
+    {
+      "keyword": "NFC West",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=NFC%20West"
+    },
+    {
+      "keyword": "Broncos",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Broncos"
+    },
+    {
+      "keyword": "Herbert",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Herbert"
+    },
+    {
+      "keyword": "Rob Leonard",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rob%20Leonard"
+    },
+    {
+      "keyword": "Jaxon Smith",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jaxon%20Smith"
+    },
+    {
+      "keyword": "Browns",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Browns"
+    },
+    {
+      "keyword": "Dolphins",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Dolphins"
+    },
+    {
+      "keyword": "Jameis",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jameis"
+    },
+    {
+      "keyword": "Ravens",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Ravens"
+    },
+    {
+      "keyword": "Zvada",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Zvada"
+    },
+    {
+      "keyword": "Bears",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bears"
+    },
+    {
+      "keyword": "DJ Moore",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=DJ%20Moore"
+    },
+    {
+      "keyword": "Mendoza",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mendoza"
+    },
+    {
+      "keyword": "Ray Davis",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Ray%20Davis"
+    },
+    {
+      "keyword": "parsons",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=parsons"
+    },
+    {
+      "keyword": "Rockets",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rockets"
+    },
+    {
+      "keyword": "Bethlehem",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bethlehem"
+    },
+    {
+      "keyword": "McVay",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=McVay"
+    },
+    {
+      "keyword": "Sunday Night Football",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Sunday%20Night%20Football"
+    },
+    {
+      "keyword": "Shedeur",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Shedeur"
+    },
+    {
+      "keyword": "JJ McCarthy",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=JJ%20McCarthy"
+    },
+    {
+      "keyword": "Lambeau",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Lambeau"
+    },
+    {
+      "keyword": "Bo Nix",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bo%20Nix"
+    },
+    {
+      "keyword": "Kubiak",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Kubiak"
+    },
+    {
+      "keyword": "Eagles",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Eagles"
+    },
+    {
+      "keyword": "Harbaugh",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Harbaugh"
+    },
+    {
+      "keyword": "Cole Bishop",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cole%20Bishop"
+    },
+    {
+      "keyword": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extracti...",
+      "traffic": "120 pts",
+      "source": "HN",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+    },
+    {
+      "keyword": "Why I Am Leaving Canonical",
+      "traffic": "177 pts",
+      "source": "HN",
+      "url": "https://vurt.org/articles/leaving-canonical/"
+    },
+    {
+      "keyword": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gr...",
+      "traffic": "390 pts",
+      "source": "HN",
+      "url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "keyword": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "traffic": "34 pts",
+      "source": "HN",
+      "url": "https://colo.to/vtv.html"
+    },
+    {
+      "keyword": "Ask HN: What are you working on? (December 2026)",
+      "traffic": "176 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50880426"
+    },
+    {
+      "keyword": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
+      "traffic": "22 pts",
+      "source": "HN",
+      "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/"
+    },
+    {
+      "keyword": "Ancient DNA shows no sign of modern dog breeds until the ...",
+      "traffic": "103 pts",
+      "source": "HN",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+    },
+    {
+      "keyword": "Native macOS on OnePlus Pad 2 Pro",
+      "traffic": "127 pts",
+      "source": "HN",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+    },
+    {
+      "keyword": "The SØPHIA Android app can spot undercover cop cars using...",
+      "traffic": "249 pts",
+      "source": "HN",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+    },
+    {
+      "keyword": "First steps on a new server",
+      "traffic": "429 pts",
+      "source": "HN",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+    },
+    {
+      "keyword": "A guide through civil court for people who show up alone",
+      "traffic": "106 pts",
+      "source": "HN",
+      "url": "https://free.law/justice-initiatives/litigant-portal/"
+    },
+    {
+      "keyword": "MIT CADR Lisp Machine Emulator in the Browser",
+      "traffic": "24 pts",
+      "source": "HN",
+      "url": "https://stass.github.io/webcadr/"
+    },
+    {
+      "keyword": "Google Fi adds Verizon as a second 5G network",
+      "traffic": "200 pts",
+      "source": "HN",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+    },
+    {
+      "keyword": "Be sure to clean up your SPF records when moving hosts",
+      "traffic": "16 pts",
+      "source": "HN",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+    },
+    {
+      "keyword": "Ask HN: Best podcasts of 2026?",
+      "traffic": "221 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50876124"
+    },
+    {
+      "keyword": "AI agent cracks HDMI's HDCP 2.x encryption with keys from...",
+      "traffic": "451 pts",
+      "source": "HN",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    },
+    {
+      "keyword": "Blood: A memory-safe systems language",
+      "traffic": "16 pts",
+      "source": "HN",
+      "url": "https://blood-lang.org/"
+    },
+    {
+      "keyword": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "traffic": "1 pts",
+      "source": "HN",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036"
+    },
+    {
+      "keyword": "I turned my hometown into a 144 km² open world by talking...",
+      "traffic": "311 pts",
+      "source": "HN",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+    },
+    {
+      "keyword": "Young viewers are rapidly losing interest in AI-made content",
+      "traffic": "49 pts",
+      "source": "HN",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+    },
+    {
+      "keyword": "Ask HN: What are you optimistic about?",
+      "traffic": "623 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50872798"
+    },
+    {
+      "keyword": "AI is writing the equivalent of the public internet every...",
+      "traffic": "360 pts",
+      "source": "HN",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "keyword": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "traffic": "260 pts",
+      "source": "HN",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    },
+    {
+      "keyword": "Rust Needs to Decentralize",
+      "traffic": "185 pts",
+      "source": "HN",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/"
+    },
+    {
+      "keyword": "Consider the Lobster (2004) [pdf]",
+      "traffic": "125 pts",
+      "source": "HN",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf"
+    },
+    {
+      "keyword": "Opus and Sonnet keep breaking written rules in skills",
+      "traffic": "114 pts",
+      "source": "HN",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+    },
+    {
+      "keyword": "Serial Diners Official Rules",
+      "traffic": "20 pts",
+      "source": "HN",
+      "url": "https://probability.ca/diners/rules.html"
+    },
+    {
+      "keyword": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "traffic": "264 pts",
+      "source": "HN",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+    },
+    {
+      "keyword": "Show HN: A robot that physically operate an iPhone",
+      "traffic": "5 pts",
+      "source": "HN",
+      "url": "https://github.com/physiclaw/PhysiClaw"
+    },
+    {
+      "keyword": "Reprogramming Kernels for Rubin",
+      "traffic": "7 pts",
+      "source": "HN",
+      "url": "https://modal.com/blog/reprogramming-rubin"
+    },
+    {
+      "keyword": "Disappearing White Christmas",
+      "traffic": "396 pts",
+      "source": "HN",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+    },
+    {
+      "keyword": "TldrTLS: TLS in Plain English",
+      "traffic": "35 pts",
+      "source": "HN",
+      "url": "https://tldrtls.com/"
+    },
+    {
+      "keyword": "An FSK radio on a tiny open-source chip",
+      "traffic": "66 pts",
+      "source": "HN",
+      "url": "https://zerotoasiccourse.com/fsk-radio/"
+    },
+    {
+      "keyword": "A Language for Nobody",
+      "traffic": "73 pts",
+      "source": "HN",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+    },
+    {
+      "keyword": "Show HN: Factorio-Like with Unreliable Components",
+      "traffic": "18 pts",
+      "source": "HN",
+      "url": "https://think-twice.me/public/rely/beta/"
+    },
+    {
+      "keyword": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and Re...",
+      "traffic": "84 pts",
+      "source": "HN",
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/"
+    },
+    {
+      "keyword": "Global Azure Outage",
+      "traffic": "207 pts",
+      "source": "HN",
+      "url": "https://azure.status.microsoft/en-us/status"
+    },
+    {
+      "keyword": "Memory safe C and C++, checked at compile time",
+      "traffic": "340 pts",
+      "source": "HN",
+      "url": "https://safe-c-project.github.io/"
+    },
+    {
+      "keyword": "Generating UUIDs in SQLite",
+      "traffic": "3 pts",
+      "source": "HN",
+      "url": "https://vic.demuzere.be/articles/generating-uuids-in-sqlite/"
+    },
+    {
+      "keyword": "Lap: A Lisp Assembly Program for x86-64",
+      "traffic": "87 pts",
+      "source": "HN",
+      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html"
+    },
+    {
+      "keyword": "Apple's password reset was offline with error 503",
+      "traffic": "371 pts",
+      "source": "HN",
+      "url": "https://iforgot.apple.com/"
+    },
+    {
+      "keyword": "OpenDNS Service Unavailable to Users in Belgium",
+      "traffic": "22 pts",
+      "source": "HN",
+      "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519"
+    },
+    {
+      "keyword": "How Diplomats See the World",
+      "traffic": "899 pts",
+      "source": "HN",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+    },
+    {
+      "keyword": "Show HN: A mashup between array-oriented lang and Korean ...",
+      "traffic": "106 pts",
+      "source": "HN",
+      "url": "https://garo-lang.interjectedfuture.com/"
+    },
+    {
+      "keyword": "3D Printed Octocontrabass Clarinet [video]",
+      "traffic": "33 pts",
+      "source": "HN",
+      "url": "https://www.youtube.com/watch?v=-MZY_Eo-awA"
+    },
+    {
+      "keyword": "Installing PWA just became way easier",
+      "traffic": "320 pts",
+      "source": "HN",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "keyword": "The history–and pleasures–of traveling and reading",
+      "traffic": "38 pts",
+      "source": "HN",
+      "url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/"
+    },
+    {
+      "keyword": "AI boom drives record rise in computer prices",
+      "traffic": "9 pts",
+      "source": "HN",
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06"
+    },
+    {
+      "keyword": "Extracting Smart Home Device Firmware with Electromagneti...",
+      "traffic": "188 pts",
+      "source": "HN",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+    },
+    {
+      "keyword": "Show HN: An etcd-compatible server in Rust backed by SlateDB",
+      "traffic": "5 pts",
+      "source": "HN",
+      "url": "https://github.com/slatedb/slatedb-etcd"
+    }
+  ]
+}
