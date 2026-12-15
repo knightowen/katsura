@@ -1,6 +1,7 @@
 {
   "description": "Trends API - Updated every 4 hours",
   "endpoints": [
+    "/trends/api/2026-12-15-16.json",
     "/trends/api/2026-12-14-20.json",
     "/trends/api/2026-12-14-00.json",
     "/trends/api/2026-12-13-08.json",
@@ -1774,6 +1775,6 @@
     "/trends/api/2026-01-02-08.json",
     "/trends/api/2026-01-02-04.json"
   ],
-  "latest": "/trends/api/2026-12-14-20.json",
-  "count": 1772
+  "latest": "/trends/api/2026-12-15-16.json",
+  "count": 1773
 }
