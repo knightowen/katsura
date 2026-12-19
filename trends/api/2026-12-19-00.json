@@ -1,0 +1,915 @@
+{
+  "timestamp": "2026-12-19-00",
+  "date": "2026-12-19",
+  "slot": "00",
+  "generated": "2026-12-19T03:28:33.909Z",
+  "count": 150,
+  "sources": [
+    "X",
+    "Wiki",
+    "TikTok",
+    "HN"
+  ],
+  "trends": [
+    {
+      "keyword": "Indiana",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Indiana"
+    },
+    {
+      "keyword": "Charlie Becker",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Charlie%20Becker"
+    },
+    {
+      "keyword": "Hoover",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Hoover"
+    },
+    {
+      "keyword": "#SmackDown",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23SmackDown"
+    },
+    {
+      "keyword": "Cignetti",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cignetti"
+    },
+    {
+      "keyword": "#iufb",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23iufb"
+    },
+    {
+      "keyword": "Provo",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Provo"
+    },
+    {
+      "keyword": "Bear Bachmeier",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bear%20Bachmeier"
+    },
+    {
+      "keyword": "#IUvsBYU",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23IUvsBYU"
+    },
+    {
+      "keyword": "Hoosiers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Hoosiers"
+    },
+    {
+      "keyword": "#GoCougs",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23GoCougs"
+    },
+    {
+      "keyword": "John McEntee",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=John%20McEntee"
+    },
+    {
+      "keyword": "Pick 6",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Pick%206"
+    },
+    {
+      "keyword": "Cougars",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cougars"
+    },
+    {
+      "keyword": "Gaetz",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Gaetz"
+    },
+    {
+      "keyword": "Ajay",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Ajay"
+    },
+    {
+      "keyword": "#BYUFOOTBALL",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23BYUFOOTBALL"
+    },
+    {
+      "keyword": "Bryant Haines",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bryant%20Haines"
+    },
+    {
+      "keyword": "Adou",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Adou"
+    },
+    {
+      "keyword": "Legree",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Legree"
+    },
+    {
+      "keyword": "gibson",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=gibson"
+    },
+    {
+      "keyword": "easter",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=easter"
+    },
+    {
+      "keyword": "Luigi",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Luigi"
+    },
+    {
+      "keyword": "Stomps",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Stomps"
+    },
+    {
+      "keyword": "Jalen Suggs",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jalen%20Suggs"
+    },
+    {
+      "keyword": "Raptors",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Raptors"
+    },
+    {
+      "keyword": "Kyler Kasper",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Kyler%20Kasper"
+    },
+    {
+      "keyword": "TPUSA",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=TPUSA"
+    },
+    {
+      "keyword": "Nick Cannon",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Nick%20Cannon"
+    },
+    {
+      "keyword": "dahlin",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=dahlin"
+    },
+    {
+      "keyword": "Blake Monroe",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Blake%20Monroe"
+    },
+    {
+      "keyword": "BYU 28",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=BYU%2028"
+    },
+    {
+      "keyword": "Sean McDonough",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Sean%20McDonough"
+    },
+    {
+      "keyword": "LJ Martin",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=LJ%20Martin"
+    },
+    {
+      "keyword": "trae young",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=trae%20young"
+    },
+    {
+      "keyword": "Baron Corbin",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Baron%20Corbin"
+    },
+    {
+      "keyword": "Giulia",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Giulia"
+    },
+    {
+      "keyword": "Go BYU",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Go%20BYU"
+    },
+    {
+      "keyword": "Brian Thompson",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Brian%20Thompson"
+    },
+    {
+      "keyword": "Trevor Bauer",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Trevor%20Bauer"
+    },
+    {
+      "keyword": "AmFest",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=AmFest"
+    },
+    {
+      "keyword": "Chelsea Green",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Chelsea%20Green"
+    },
+    {
+      "keyword": "Walker Lyons",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Walker%20Lyons"
+    },
+    {
+      "keyword": "Atkinson",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Atkinson"
+    },
+    {
+      "keyword": "Frank Ocean",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Frank%20Ocean"
+    },
+    {
+      "keyword": "Matt Turner",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Matt%20Turner"
+    },
+    {
+      "keyword": "Denver Barkey",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Denver%20Barkey"
+    },
+    {
+      "keyword": "Lady Vols",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Lady%20Vols"
+    },
+    {
+      "keyword": "Mamu",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mamu"
+    },
+    {
+      "keyword": "Lee Beebe Jr.",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Lee%20Beebe%20Jr."
+    },
+    {
+      "keyword": "Killing of JonBenét Ramsey",
+      "traffic": "182K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+    },
+    {
+      "keyword": "XXX (film series)",
+      "traffic": "142K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXX_(film_series)"
+    },
+    {
+      "keyword": "Deaths in 2026",
+      "traffic": "137K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+      "keyword": "Harvest now, decrypt later",
+      "traffic": "126K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later"
+    },
+    {
+      "keyword": "Jeff Bezos",
+      "traffic": "118K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+      "keyword": "Luigi Mangione",
+      "traffic": "116K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+    },
+    {
+      "keyword": "List of Marvel Cinematic Universe films",
+      "traffic": "108K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+      "keyword": "Anna's Archive",
+      "traffic": "107K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+    },
+    {
+      "keyword": "XXXX (beer)",
+      "traffic": "103K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+    },
+    {
+      "keyword": "TamilRockers",
+      "traffic": "98K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/TamilRockers"
+    },
+    {
+      "keyword": "Ah Meng",
+      "traffic": "97K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+    },
+    {
+      "keyword": "Howard Lutnick",
+      "traffic": "87K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+    },
+    {
+      "keyword": "Ramayana (2026 film)",
+      "traffic": "83K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+    },
+    {
+      "keyword": "2027 PDC World Darts Championship",
+      "traffic": "82K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+      "keyword": "Ansel Adams",
+      "traffic": "79K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+      "keyword": "Anya Taylor-Joy",
+      "traffic": "78K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy"
+    },
+    {
+      "keyword": "Dune (2021 film)",
+      "traffic": "77K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)"
+    },
+    {
+      "keyword": "XXX (2002 film)",
+      "traffic": "73K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)"
+    },
+    {
+      "keyword": "XXX (Kendrick Lamar song)",
+      "traffic": "71K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)"
+    },
+    {
+      "keyword": "Secret Wars",
+      "traffic": "71K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Secret_Wars"
+    },
+    {
+      "keyword": "Dune: Part Two",
+      "traffic": "63K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two"
+    },
+    {
+      "keyword": "Elizabeth Holmes",
+      "traffic": "62K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+      "keyword": "XXXXX (album)",
+      "traffic": "61K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXXXX_(album)"
+    },
+    {
+      "keyword": "Florence Pugh",
+      "traffic": "60K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Florence_Pugh"
+    },
+    {
+      "keyword": "Tommy Tuberville",
+      "traffic": "60K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville"
+    },
+    {
+      "keyword": "Doctor Doom",
+      "traffic": "59K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Doom"
+    },
+    {
+      "keyword": "Justin Timberlake",
+      "traffic": "59K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Justin_Timberlake"
+    },
+    {
+      "keyword": "Robert Downey Jr.",
+      "traffic": "56K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr."
+    },
+    {
+      "keyword": "Lucille Ball",
+      "traffic": "53K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Lucille_Ball"
+    },
+    {
+      "keyword": "Patsy Ramsey",
+      "traffic": "52K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
+    },
+    {
+      "keyword": "Marvel Cinematic Universe: Phase Six",
+      "traffic": "52K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    },
+    {
+      "keyword": "Killing of Jacky Liang",
+      "traffic": "52K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang"
+    },
+    {
+      "keyword": "Ray Gunn",
+      "traffic": "51K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+    },
+    {
+      "keyword": "House of Lords",
+      "traffic": "51K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/House_of_Lords"
+    },
+    {
+      "keyword": "Roberto Martínez",
+      "traffic": "50K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Roberto_Martínez"
+    },
+    {
+      "keyword": "John Bennett Ramsey",
+      "traffic": "50K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+    },
+    {
+      "keyword": "Marvel Cinematic Universe",
+      "traffic": "49K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
+    },
+    {
+      "keyword": "Sylvester Stallone",
+      "traffic": "49K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
+    },
+    {
+      "keyword": "Mark Zuckerberg",
+      "traffic": "49K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+    },
+    {
+      "keyword": "O.M: Operation Mole",
+      "traffic": "49K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole"
+    },
+    {
+      "keyword": "XHamster",
+      "traffic": "48K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XHamster"
+    },
+    {
+      "keyword": "Vanessa Kirby",
+      "traffic": "48K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Vanessa_Kirby"
+    },
+    {
+      "keyword": "Geneviève Bujold",
+      "traffic": "47K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Geneviève_Bujold"
+    },
+    {
+      "keyword": "Killing of Brian Thompson",
+      "traffic": "46K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
+    },
+    {
+      "keyword": "Spider-Man: Brand New Day",
+      "traffic": "45K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+    },
+    {
+      "keyword": "Avengers: Endgame",
+      "traffic": "45K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+    },
+    {
+      "keyword": "Bigg Boss (Hindi TV series) season 20",
+      "traffic": "45K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20"
+    },
+    {
+      "keyword": "Bob Reynolds (Marvel Cinematic Universe)",
+      "traffic": "45K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Bob_Reynolds_(Marvel_Cinematic_Universe)"
+    },
+    {
+      "keyword": "XNXX",
+      "traffic": "44K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XNXX"
+    },
+    {
+      "keyword": "Jessica Biel",
+      "traffic": "44K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Jessica_Biel"
+    },
+    {
+      "keyword": "Three bugs in Anthropic's verified Rattle parser",
+      "traffic": "314 pts",
+      "source": "HN",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+      "keyword": "Anna's Archive Torrent Swarm Triage",
+      "traffic": "933 pts",
+      "source": "HN",
+      "url": "https://project-elyx.github.io/ATor/"
+    },
+    {
+      "keyword": "Muse Glimmer 1.5",
+      "traffic": "364 pts",
+      "source": "HN",
+      "url": "https://dev.meta.ai/models/muse-glimmer"
+    },
+    {
+      "keyword": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "traffic": "63 pts",
+      "source": "HN",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+    },
+    {
+      "keyword": "Muse Video 2",
+      "traffic": "54 pts",
+      "source": "HN",
+      "url": "https://dev.meta.ai/models/muse-video"
+    },
+    {
+      "keyword": "Redis confirms GitHub breach: Hijacked accounts hit signi...",
+      "traffic": "201 pts",
+      "source": "HN",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+    },
+    {
+      "keyword": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano ...",
+      "traffic": "226 pts",
+      "source": "HN",
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "keyword": "New versions of CockroachDB are going to be closed source",
+      "traffic": "249 pts",
+      "source": "HN",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+    },
+    {
+      "keyword": "Swarmholler: Search Anna's Archive and other book and pap...",
+      "traffic": "227 pts",
+      "source": "HN",
+      "url": "https://github.com/emberian/swarmholler"
+    },
+    {
+      "keyword": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "traffic": "31 pts",
+      "source": "HN",
+      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html"
+    },
+    {
+      "keyword": "Bongo Cat",
+      "traffic": "177 pts",
+      "source": "HN",
+      "url": "https://bongo.cat/"
+    },
+    {
+      "keyword": "GPT‑Live‑1.2 with full-duplex video",
+      "traffic": "412 pts",
+      "source": "HN",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "keyword": "Next-token prediction in 0.76 milliseconds on a single CP...",
+      "traffic": "47 pts",
+      "source": "HN",
+      "url": "https://arxiv.org/abs/2612.28930"
+    },
+    {
+      "keyword": "GTA VI Now Playable at 30 FPS on Linux",
+      "traffic": "269 pts",
+      "source": "HN",
+      "url": "https://portwatch-vi.xyz/"
+    },
+    {
+      "keyword": "Computing an inverse modulo a power of two",
+      "traffic": "34 pts",
+      "source": "HN",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/"
+    },
+    {
+      "keyword": "Gemini Helium",
+      "traffic": "633 pts",
+      "source": "HN",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "keyword": "Anthropic's Rattle Language",
+      "traffic": "593 pts",
+      "source": "HN",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "keyword": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "traffic": "184 pts",
+      "source": "HN",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+    },
+    {
+      "keyword": "Solution for Noita's eye messages puzzle",
+      "traffic": "38 pts",
+      "source": "HN",
+      "url": "https://github.com/Amon0x/noita-eyes"
+    },
+    {
+      "keyword": "The Future of Libjpeg-Turbo",
+      "traffic": "265 pts",
+      "source": "HN",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+    },
+    {
+      "keyword": "Lies, Damned Lies, and AI Benchmarks",
+      "traffic": "499 pts",
+      "source": "HN",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "keyword": "Immich v4.0",
+      "traffic": "190 pts",
+      "source": "HN",
+      "url": "https://immich.app/blog/v4.0.0-release"
+    },
+    {
+      "keyword": "Ask HN: How can one help improve open models?",
+      "traffic": "6 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50960937"
+    },
+    {
+      "keyword": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "traffic": "108 pts",
+      "source": "HN",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html"
+    },
+    {
+      "keyword": "LePallas: Lean-Assisted Formal Verification of TPU Pallas...",
+      "traffic": "20 pts",
+      "source": "HN",
+      "url": "https://arxiv.org/abs/2612.14168"
+    },
+    {
+      "keyword": "British tax agency was hacked and never told 8.5M people ...",
+      "traffic": "389 pts",
+      "source": "HN",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    },
+    {
+      "keyword": "DAWG – Generating transformer layers from scratch (intera...",
+      "traffic": "19 pts",
+      "source": "HN",
+      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html"
+    },
+    {
+      "keyword": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed...",
+      "traffic": "43 pts",
+      "source": "HN",
+      "url": "https://subjective.work/blog/piskuit/en.html"
+    },
+    {
+      "keyword": "Once a year, millions of marine worms rise from American ...",
+      "traffic": "27 pts",
+      "source": "HN",
+      "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4"
+    },
+    {
+      "keyword": "I Love APL and Tacit Programming [video]",
+      "traffic": "49 pts",
+      "source": "HN",
+      "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck"
+    },
+    {
+      "keyword": "Long Live Anna's Archive",
+      "traffic": "1176 pts",
+      "source": "HN",
+      "url": "https://murugappan.com/long-live-annas-archive/"
+    },
+    {
+      "keyword": "Ask HN: Should HN have its own /meet page?",
+      "traffic": "332 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50950472"
+    },
+    {
+      "keyword": "Ask HN: What is the point of LICENCE in the AI age?",
+      "traffic": "150 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50954030"
+    },
+    {
+      "keyword": "Ask HN: Intentional Typos on HN?",
+      "traffic": "72 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50953555"
+    },
+    {
+      "keyword": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "traffic": "1 pts",
+      "source": "HN",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm"
+    },
+    {
+      "keyword": "Trees Before Trees: A Natural History of Billions of Year...",
+      "traffic": "85 pts",
+      "source": "HN",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/"
+    },
+    {
+      "keyword": "My first hardware project in Shenzhen",
+      "traffic": "327 pts",
+      "source": "HN",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+    },
+    {
+      "keyword": "Contabo got pwned. How bad is it? They'd like to know too",
+      "traffic": "309 pts",
+      "source": "HN",
+      "url": "https://chalmovsky.com/posts/contabo"
+    },
+    {
+      "keyword": "Own Your Phone",
+      "traffic": "1955 pts",
+      "source": "HN",
+      "url": "https://www.ownyourphone.org/"
+    },
+    {
+      "keyword": "M 7.1 – East of Hokkaido, Japan",
+      "traffic": "157 pts",
+      "source": "HN",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
+    },
+    {
+      "keyword": "The Hacker News community in your city",
+      "traffic": "826 pts",
+      "source": "HN",
+      "url": "https://meet.hn"
+    },
+    {
+      "keyword": "IP address retention by ISPs approved in Germany",
+      "traffic": "456 pts",
+      "source": "HN",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+    },
+    {
+      "keyword": "Mistral 5 Nano and Flash",
+      "traffic": "1647 pts",
+      "source": "HN",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "keyword": "Using Apple's foundation models in Wolfram Language sessions",
+      "traffic": "85 pts",
+      "source": "HN",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659"
+    },
+    {
+      "keyword": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "traffic": "670 pts",
+      "source": "HN",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "keyword": "Linux Mint: apt filter to prevent installing GNOME by acc...",
+      "traffic": "11 pts",
+      "source": "HN",
+      "url": "https://github.com/linuxmint/mintsystem/pull/154"
+    },
+    {
+      "keyword": "Bill C-22's passage is a generational mistake",
+      "traffic": "1623 pts",
+      "source": "HN",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    },
+    {
+      "keyword": "Internet Friends",
+      "traffic": "3252 pts",
+      "source": "HN",
+      "url": "https://xkcd.com/3338/"
+    },
+    {
+      "keyword": "Faster Monte Carlo with Rust's Algebraic Floats",
+      "traffic": "21 pts",
+      "source": "HN",
+      "url": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/"
+    },
+    {
+      "keyword": "AIs Shouldn't Be Landlords",
+      "traffic": "9 pts",
+      "source": "HN",
+      "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/"
+    }
+  ]
+}
