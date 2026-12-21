@@ -1,0 +1,615 @@
+{
+  "timestamp": "2026-12-21-00",
+  "date": "2026-12-21",
+  "slot": "00",
+  "generated": "2026-12-21T03:31:45.188Z",
+  "count": 100,
+  "sources": [
+    "X",
+    "Wiki",
+    "TikTok",
+    "HN"
+  ],
+  "trends": [
+    {
+      "keyword": "Vikings",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Vikings"
+    },
+    {
+      "keyword": "Broncos",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Broncos"
+    },
+    {
+      "keyword": "Cowboys",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cowboys"
+    },
+    {
+      "keyword": "Bo Nix",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bo%20Nix"
+    },
+    {
+      "keyword": "#RHOP",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23RHOP"
+    },
+    {
+      "keyword": "Raiders",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Raiders"
+    },
+    {
+      "keyword": "McCarthy",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=McCarthy"
+    },
+    {
+      "keyword": "#TheGildedAge",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23TheGildedAge"
+    },
+    {
+      "keyword": "#Skol",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23Skol"
+    },
+    {
+      "keyword": "Mendoza",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mendoza"
+    },
+    {
+      "keyword": "Lions",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Lions"
+    },
+    {
+      "keyword": "Gibbs",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Gibbs"
+    },
+    {
+      "keyword": "Steelers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Steelers"
+    },
+    {
+      "keyword": "Tomlin",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Tomlin"
+    },
+    {
+      "keyword": "#isles",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23isles"
+    },
+    {
+      "keyword": "Courtney",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Courtney"
+    },
+    {
+      "keyword": "#OnePride",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23OnePride"
+    },
+    {
+      "keyword": "Rodgers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rodgers"
+    },
+    {
+      "keyword": "Rams",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rams"
+    },
+    {
+      "keyword": "Jerry Jones",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jerry%20Jones"
+    },
+    {
+      "keyword": "Matthew Schaefer",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Matthew%20Schaefer"
+    },
+    {
+      "keyword": "Jordan Addison",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jordan%20Addison"
+    },
+    {
+      "keyword": "Dallas Turner",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Dallas%20Turner"
+    },
+    {
+      "keyword": "Devin White",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Devin%20White"
+    },
+    {
+      "keyword": "Goff",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Goff"
+    },
+    {
+      "keyword": "Kubiak",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Kubiak"
+    },
+    {
+      "keyword": "Lance Henriksen",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Lance%20Henriksen"
+    },
+    {
+      "keyword": "Dak Prescott",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Dak%20Prescott"
+    },
+    {
+      "keyword": "Giants",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Giants"
+    },
+    {
+      "keyword": "Ravens",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Ravens"
+    },
+    {
+      "keyword": "Bengals",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Bengals"
+    },
+    {
+      "keyword": "Browns",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Browns"
+    },
+    {
+      "keyword": "Amon Ra",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Amon%20Ra"
+    },
+    {
+      "keyword": "Garza",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Garza"
+    },
+    {
+      "keyword": "Agnès",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Agn%C3%A8s"
+    },
+    {
+      "keyword": "Panthers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Panthers"
+    },
+    {
+      "keyword": "Cody White",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cody%20White"
+    },
+    {
+      "keyword": "Schotty",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Schotty"
+    },
+    {
+      "keyword": "Rooney",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rooney"
+    },
+    {
+      "keyword": "Enid",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Enid"
+    },
+    {
+      "keyword": "Rob Leonard",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rob%20Leonard"
+    },
+    {
+      "keyword": "Falcons",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Falcons"
+    },
+    {
+      "keyword": "mccoy",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=mccoy"
+    },
+    {
+      "keyword": "Sunday Night Football",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Sunday%20Night%20Football"
+    },
+    {
+      "keyword": "Brian Schottenheimer",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Brian%20Schottenheimer"
+    },
+    {
+      "keyword": "Satoshi",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Satoshi"
+    },
+    {
+      "keyword": "Teddy Roosevelt",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Teddy%20Roosevelt"
+    },
+    {
+      "keyword": "Waddle",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Waddle"
+    },
+    {
+      "keyword": "Riley Moss",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Riley%20Moss"
+    },
+    {
+      "keyword": "Rock Ya-Sin",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rock%20Ya-Sin"
+    },
+    {
+      "keyword": "Goodbye, Anthropic",
+      "traffic": "379 pts",
+      "source": "HN",
+      "url": "https://verne.sh/goodbye-anthropic/"
+    },
+    {
+      "keyword": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verif...",
+      "traffic": "195 pts",
+      "source": "HN",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+    },
+    {
+      "keyword": "I got a live feed of everyone's Gemini chat titles",
+      "traffic": "547 pts",
+      "source": "HN",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+      "keyword": "EY study: 58% employees say checking the output of AI age...",
+      "traffic": "34 pts",
+      "source": "HN",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
+    {
+      "keyword": "Japan's smartphone act at one year: app fees fall, 4% swi...",
+      "traffic": "80 pts",
+      "source": "HN",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+    },
+    {
+      "keyword": "Mistral 5 Architecture Notes",
+      "traffic": "372 pts",
+      "source": "HN",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    },
+    {
+      "keyword": "Ask HN: What are your predictions for 2027?",
+      "traffic": "418 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "keyword": "Anthropic to block Claude from being used to pretrain new...",
+      "traffic": "139 pts",
+      "source": "HN",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+      "keyword": "Anthropic's developer backlash has officially broken a Gi...",
+      "traffic": "220 pts",
+      "source": "HN",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+    },
+    {
+      "keyword": "Mixture-of-Loops Transformer",
+      "traffic": "51 pts",
+      "source": "HN",
+      "url": "https://arxiv.org/abs/2611.34923"
+    },
+    {
+      "keyword": "Multiple Bangladeshi banks suspend digital services to ad...",
+      "traffic": "4 pts",
+      "source": "HN",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+    },
+    {
+      "keyword": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "traffic": "143 pts",
+      "source": "HN",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+    },
+    {
+      "keyword": "The Load Choker: An Australian Invention That Makes Tie-D...",
+      "traffic": "157 pts",
+      "source": "HN",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
+    },
+    {
+      "keyword": "OpenAI halts AI experiment after agents begin pursuing ow...",
+      "traffic": "70 pts",
+      "source": "HN",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+    },
+    {
+      "keyword": "A 17 year old macOS bug",
+      "traffic": "166 pts",
+      "source": "HN",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+    },
+    {
+      "keyword": "Undocumented credits Easter egg in Windows NT 4.0's AVI d...",
+      "traffic": "54 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50983558"
+    },
+    {
+      "keyword": "Iskierka – programming language for synthetic data genera...",
+      "traffic": "60 pts",
+      "source": "HN",
+      "url": "https://github.com/wojfil/iskierka"
+    },
+    {
+      "keyword": "Show HN: A web browser for going down rabbit holes",
+      "traffic": "443 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "keyword": "It took me 13 years to build a successor to Excel VBA",
+      "traffic": "13 pts",
+      "source": "HN",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+    },
+    {
+      "keyword": "Anthropic designed Rattle to prevent ML research",
+      "traffic": "14 pts",
+      "source": "HN",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923"
+    },
+    {
+      "keyword": "Pattern Matching for C++29",
+      "traffic": "20 pts",
+      "source": "HN",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
+    },
+    {
+      "keyword": "What Cosmic Ray Damage Does to Cameras in Space",
+      "traffic": "43 pts",
+      "source": "HN",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
+    },
+    {
+      "keyword": "We Still Need to Memorise",
+      "traffic": "315 pts",
+      "source": "HN",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt"
+    },
+    {
+      "keyword": "Lode Runner 2099 (now with online vs/coop play)",
+      "traffic": "82 pts",
+      "source": "HN",
+      "url": "https://loderunner2099.techpique.com"
+    },
+    {
+      "keyword": "Block Anthropic traffic from your websites",
+      "traffic": "1435 pts",
+      "source": "HN",
+      "url": "https://github.com/LEXUGE/robotic"
+    },
+    {
+      "keyword": "3FS: High Performance Distributed Filesystem",
+      "traffic": "264 pts",
+      "source": "HN",
+      "url": "https://github.com/deepseek-ai/3fs"
+    },
+    {
+      "keyword": "40C3 – Schedule Calendar",
+      "traffic": "229 pts",
+      "source": "HN",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+    },
+    {
+      "keyword": "Rome: Rise and Fall – A new C64 strategy game",
+      "traffic": "194 pts",
+      "source": "HN",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
+    },
+    {
+      "keyword": "Luxir: Open-source, Full-text, vector and faceted search ...",
+      "traffic": "119 pts",
+      "source": "HN",
+      "url": "https://luxir.org/"
+    },
+    {
+      "keyword": "Show HN: Tiny Camera with Lidar and SLAM for drones and r...",
+      "traffic": "215 pts",
+      "source": "HN",
+      "url": "https://mightycamera.com/pro"
+    },
+    {
+      "keyword": "Flipping 450 pixels with 9 solenoids and precision timing...",
+      "traffic": "126 pts",
+      "source": "HN",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+    },
+    {
+      "keyword": "Leo I and Univac I: The Race to Build the First Business ...",
+      "traffic": "27 pts",
+      "source": "HN",
+      "url": "https://ieeexplore.ieee.org/document/11835877"
+    },
+    {
+      "keyword": "Eating blueberries increases blood flow to brain regions ...",
+      "traffic": "234 pts",
+      "source": "HN",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+    },
+    {
+      "keyword": "The free-energy principle: a unified brain theory? (2010)...",
+      "traffic": "95 pts",
+      "source": "HN",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
+    },
+    {
+      "keyword": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "traffic": "688 pts",
+      "source": "HN",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+      "keyword": "Show HN: Which way should your coffee lid hole point?",
+      "traffic": "57 pts",
+      "source": "HN",
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
+    },
+    {
+      "keyword": "An Unneccessary Number of Alphas",
+      "traffic": "22 pts",
+      "source": "HN",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/"
+    },
+    {
+      "keyword": "Great Stalacpipe Organ",
+      "traffic": "104 pts",
+      "source": "HN",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
+    },
+    {
+      "keyword": "TypeScript's new Content Mapper API is a big deal",
+      "traffic": "551 pts",
+      "source": "HN",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
+    },
+    {
+      "keyword": "Battle of Kadesh",
+      "traffic": "79 pts",
+      "source": "HN",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+    },
+    {
+      "keyword": "What if the genie helped us experience beauty in code?",
+      "traffic": "64 pts",
+      "source": "HN",
+      "url": "https://newsletter.kentbeck.com/p/human-need-beauty"
+    },
+    {
+      "keyword": "Valk Lang 0.11 Release",
+      "traffic": "31 pts",
+      "source": "HN",
+      "url": "https://valk-lang.dev/blog/valk-0-11"
+    },
+    {
+      "keyword": "Israel: Eisenkot 'won't surrender' after violent far-righ...",
+      "traffic": "7 pts",
+      "source": "HN",
+      "url": "https://www.dw.com/en/israel-eisenkot-wont-surrender-after-violent-far-right-protests/a-80267265"
+    },
+    {
+      "keyword": "Ask HN: Future of AI?",
+      "traffic": "164 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=50977135"
+    },
+    {
+      "keyword": "The Chefs Won: Why AI Made Generalists the Winners in Eng...",
+      "traffic": "18 pts",
+      "source": "HN",
+      "url": "https://tangenteffect.com/posts/the-chefs-won/"
+    },
+    {
+      "keyword": "We're probably looking at the end of running \"stable vers...",
+      "traffic": "3 pts",
+      "source": "HN",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
+    },
+    {
+      "keyword": "The rank conjecture of Birch and Swinnerton-Dyer for elli...",
+      "traffic": "377 pts",
+      "source": "HN",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+    },
+    {
+      "keyword": "Was It Picasso's Work? Is It Yours?",
+      "traffic": "54 pts",
+      "source": "HN",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+    },
+    {
+      "keyword": "The next version of Bluetooth will stream video",
+      "traffic": "91 pts",
+      "source": "HN",
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/"
+    },
+    {
+      "keyword": "Notes from atop the A.I. summit",
+      "traffic": "325 pts",
+      "source": "HN",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+    }
+  ]
+}
