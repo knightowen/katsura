@@ -1,0 +1,915 @@
+{
+  "timestamp": "2026-12-26-12",
+  "date": "2026-12-26",
+  "slot": "12",
+  "generated": "2026-12-26T14:36:47.041Z",
+  "count": 150,
+  "sources": [
+    "X",
+    "Wiki",
+    "TikTok",
+    "HN"
+  ],
+  "trends": [
+    {
+      "keyword": "Cuba",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Cuba"
+    },
+    {
+      "keyword": "Good Saturday",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Good%20Saturday"
+    },
+    {
+      "keyword": "Boxing Day",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Boxing%20Day"
+    },
+    {
+      "keyword": "Happy Kwanzaa",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Happy%20Kwanzaa"
+    },
+    {
+      "keyword": "Karlissa",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Karlissa"
+    },
+    {
+      "keyword": "Jaidyn",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jaidyn"
+    },
+    {
+      "keyword": "Jennifer Lawrence",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jennifer%20Lawrence"
+    },
+    {
+      "keyword": "Mexico Championship",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mexico%20Championship"
+    },
+    {
+      "keyword": "Caturday",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Caturday"
+    },
+    {
+      "keyword": "Christa Pike",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Christa%20Pike"
+    },
+    {
+      "keyword": "INER",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=INER"
+    },
+    {
+      "keyword": "#SaturdayVibes",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23SaturdayVibes"
+    },
+    {
+      "keyword": "Snape",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Snape"
+    },
+    {
+      "keyword": "Victory Saturday",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Victory%20Saturday"
+    },
+    {
+      "keyword": "#IWillAlwaysSaveYouEP2",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23IWillAlwaysSaveYouEP2"
+    },
+    {
+      "keyword": "Leeds",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Leeds"
+    },
+    {
+      "keyword": "St. Stephen",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=St.%20Stephen"
+    },
+    {
+      "keyword": "#SaturdayMotivation",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23SaturdayMotivation"
+    },
+    {
+      "keyword": "Manzambi",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Manzambi"
+    },
+    {
+      "keyword": "Maldives",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Maldives"
+    },
+    {
+      "keyword": "Saint Stephen",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Saint%20Stephen"
+    },
+    {
+      "keyword": "Happy Boxing",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Happy%20Boxing"
+    },
+    {
+      "keyword": "Ryan Clark",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Ryan%20Clark"
+    },
+    {
+      "keyword": "havana",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=havana"
+    },
+    {
+      "keyword": "Jakarta",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jakarta"
+    },
+    {
+      "keyword": "Blueface",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Blueface"
+    },
+    {
+      "keyword": "Rowling",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rowling"
+    },
+    {
+      "keyword": "Stafford",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Stafford"
+    },
+    {
+      "keyword": "cobalt",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=cobalt"
+    },
+    {
+      "keyword": "Epiphany",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Epiphany"
+    },
+    {
+      "keyword": "McVay",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=McVay"
+    },
+    {
+      "keyword": "Monroe Doctrine",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Monroe%20Doctrine"
+    },
+    {
+      "keyword": "Hazard",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Hazard"
+    },
+    {
+      "keyword": "#FirstNewYearWithMyPlanet",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23FirstNewYearWithMyPlanet"
+    },
+    {
+      "keyword": "Danhausen",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Danhausen"
+    },
+    {
+      "keyword": "Nochebuena",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Nochebuena"
+    },
+    {
+      "keyword": "USS Hershel &quot;Woody&quot; Williams",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=USS%20Hershel%20%26quot%3BWoody%26quot%3B%20Williams"
+    },
+    {
+      "keyword": "Nils",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Nils"
+    },
+    {
+      "keyword": "Rickman",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rickman"
+    },
+    {
+      "keyword": "Rittenhouse",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rittenhouse"
+    },
+    {
+      "keyword": "Draymond",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Draymond"
+    },
+    {
+      "keyword": "Al Jazeera",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Al%20Jazeera"
+    },
+    {
+      "keyword": "Savannah",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Savannah"
+    },
+    {
+      "keyword": "Zakk",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Zakk"
+    },
+    {
+      "keyword": "Florio",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Florio"
+    },
+    {
+      "keyword": "Trinidad",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Trinidad"
+    },
+    {
+      "keyword": "Darnold",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Darnold"
+    },
+    {
+      "keyword": "Jimi Hendrix",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Jimi%20Hendrix"
+    },
+    {
+      "keyword": "Puka",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Puka"
+    },
+    {
+      "keyword": "Tobago",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Tobago"
+    },
+    {
+      "keyword": "Clint Eastwood",
+      "traffic": "386K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+    },
+    {
+      "keyword": "Saturday night special",
+      "traffic": "346K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Saturday_night_special"
+    },
+    {
+      "keyword": "Werwulf",
+      "traffic": "333K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Werwulf"
+    },
+    {
+      "keyword": "Cédric Doumbé",
+      "traffic": "308K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Cédric_Doumbé"
+    },
+    {
+      "keyword": "The Further Mis-Adventures of Cliff Booth",
+      "traffic": "178K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+    },
+    {
+      "keyword": "George Michael",
+      "traffic": "161K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/George_Michael"
+    },
+    {
+      "keyword": "Jake Paul",
+      "traffic": "152K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Jake_Paul"
+    },
+    {
+      "keyword": "Deaths in 2026",
+      "traffic": "148K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+      "keyword": "It's a Wonderful Life",
+      "traffic": "147K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life"
+    },
+    {
+      "keyword": "Macaulay Culkin",
+      "traffic": "145K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin"
+    },
+    {
+      "keyword": "Dune: Part Three",
+      "traffic": "144K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+    },
+    {
+      "keyword": "That's Not Me (The Beach Boys song)",
+      "traffic": "124K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/That's_Not_Me_(The_Beach_Boys_song)"
+    },
+    {
+      "keyword": "XXX: State of the Union",
+      "traffic": "122K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union"
+    },
+    {
+      "keyword": "XXX: Return of Xander Cage",
+      "traffic": "121K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
+    },
+    {
+      "keyword": "National Payments Corporation of India",
+      "traffic": "117K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+    },
+    {
+      "keyword": "Bel Powley",
+      "traffic": "109K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Bel_Powley"
+    },
+    {
+      "keyword": "A Christmas Story",
+      "traffic": "108K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/A_Christmas_Story"
+    },
+    {
+      "keyword": "Christmas",
+      "traffic": "107K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Christmas"
+    },
+    {
+      "keyword": "Ah Meng",
+      "traffic": "107K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+    },
+    {
+      "keyword": "James Stewart",
+      "traffic": "103K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/James_Stewart"
+    },
+    {
+      "keyword": "Home Alone",
+      "traffic": "102K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Home_Alone"
+    },
+    {
+      "keyword": "Catherine O'Hara",
+      "traffic": "99K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Catherine_O'Hara"
+    },
+    {
+      "keyword": "Clint Eastwood filmography",
+      "traffic": "96K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+    },
+    {
+      "keyword": "XNXX",
+      "traffic": "93K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XNXX"
+    },
+    {
+      "keyword": "North Pole",
+      "traffic": "92K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/North_Pole"
+    },
+    {
+      "keyword": "Cape Cod Air Force Station",
+      "traffic": "90K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station"
+    },
+    {
+      "keyword": "Signal for Help",
+      "traffic": "90K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Signal_for_Help"
+    },
+    {
+      "keyword": "XXXX (beer)",
+      "traffic": "88K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+    },
+    {
+      "keyword": "Jumanji: Open World",
+      "traffic": "87K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
+    },
+    {
+      "keyword": "John Lithgow",
+      "traffic": "86K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/John_Lithgow"
+    },
+    {
+      "keyword": "Aakasamlo Oka Tara",
+      "traffic": "86K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+    },
+    {
+      "keyword": "Arabella Stanton",
+      "traffic": "84K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+    },
+    {
+      "keyword": "Elizabeth Debicki",
+      "traffic": "84K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+    },
+    {
+      "keyword": "Donna Reed",
+      "traffic": "82K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Donna_Reed"
+    },
+    {
+      "keyword": "Janet McTeer",
+      "traffic": "81K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
+    },
+    {
+      "keyword": "Vera-Ellen",
+      "traffic": "81K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Vera-Ellen"
+    },
+    {
+      "keyword": "Kh-101",
+      "traffic": "79K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Kh-101"
+    },
+    {
+      "keyword": "Lewis Cope",
+      "traffic": "78K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Cope"
+    },
+    {
+      "keyword": "Bing Crosby",
+      "traffic": "76K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Bing_Crosby"
+    },
+    {
+      "keyword": "Nick Cannon",
+      "traffic": "75K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+    },
+    {
+      "keyword": "Nick Frost",
+      "traffic": "75K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Nick_Frost"
+    },
+    {
+      "keyword": "People's Liberation Army Rocket Force",
+      "traffic": "73K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/People's_Liberation_Army_Rocket_Force"
+    },
+    {
+      "keyword": "Scott Eastwood",
+      "traffic": "71K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+    },
+    {
+      "keyword": "XXX (2002 film)",
+      "traffic": "69K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)"
+    },
+    {
+      "keyword": "Rosemary Clooney",
+      "traffic": "68K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Rosemary_Clooney"
+    },
+    {
+      "keyword": "New York City, New York",
+      "traffic": "68K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/New_York_City,_New_York"
+    },
+    {
+      "keyword": "White Christmas (film)",
+      "traffic": "68K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/White_Christmas_(film)"
+    },
+    {
+      "keyword": "Avengers: Secret Wars",
+      "traffic": "67K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
+    },
+    {
+      "keyword": "Mariah Carey",
+      "traffic": "67K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Mariah_Carey"
+    },
+    {
+      "keyword": "Danny Mac",
+      "traffic": "65K",
+      "source": "Wiki",
+      "url": "https://en.wikipedia.org/wiki/Danny_Mac"
+    },
+    {
+      "keyword": "Simpler, Faster, Alternative to Nix",
+      "traffic": "89 pts",
+      "source": "HN",
+      "url": "https://namios.dev/#"
+    },
+    {
+      "keyword": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "traffic": "128 pts",
+      "source": "HN",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+    },
+    {
+      "keyword": "Lost our home in Georgia to eminent domain for a data center",
+      "traffic": "83 pts",
+      "source": "HN",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+    },
+    {
+      "keyword": "Freenet 1.0",
+      "traffic": "1274 pts",
+      "source": "HN",
+      "url": "https://freenet.org/about/news/freenet-1-0/"
+    },
+    {
+      "keyword": "Ask HN: Why are phone networks not compromised yet?",
+      "traffic": "16 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=51061126"
+    },
+    {
+      "keyword": "Ask HN: What fiction books have you been reading in 2026?",
+      "traffic": "511 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "keyword": "End of an Era",
+      "traffic": "668 pts",
+      "source": "HN",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    },
+    {
+      "keyword": "Happy Eyeballs v3 in Firefox",
+      "traffic": "111 pts",
+      "source": "HN",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+    },
+    {
+      "keyword": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "traffic": "31 pts",
+      "source": "HN",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
+    },
+    {
+      "keyword": "Glibc cbrt is not monotonic",
+      "traffic": "40 pts",
+      "source": "HN",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+    },
+    {
+      "keyword": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "traffic": "1 pts",
+      "source": "HN",
+      "url": "https://9mothers.com/careers"
+    },
+    {
+      "keyword": "German voice actors who fear being dubbed out of existenc...",
+      "traffic": "19 pts",
+      "source": "HN",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo"
+    },
+    {
+      "keyword": "One Flipped Bit Sent Russian Missile into Finland",
+      "traffic": "16 pts",
+      "source": "HN",
+      "url": "https://100toolkit.com/blog/kh101-finland/"
+    },
+    {
+      "keyword": "Thin NbP wires outperform copper in computer chips",
+      "traffic": "110 pts",
+      "source": "HN",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+    },
+    {
+      "keyword": "Inference Cooperative",
+      "traffic": "399 pts",
+      "source": "HN",
+      "url": "https://docs.inference.coop/"
+    },
+    {
+      "keyword": "How lab-made lightning is creating cleaner fertiliser",
+      "traffic": "9 pts",
+      "source": "HN",
+      "url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels"
+    },
+    {
+      "keyword": "A proposal for a new KDE design system",
+      "traffic": "300 pts",
+      "source": "HN",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
+    },
+    {
+      "keyword": "Sale of Meta smart glasses banned in Netherlands",
+      "traffic": "19 pts",
+      "source": "HN",
+      "url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
+    },
+    {
+      "keyword": "The Grug Brained Developer (2022)",
+      "traffic": "703 pts",
+      "source": "HN",
+      "url": "https://grugbrain.dev/"
+    },
+    {
+      "keyword": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "traffic": "195 pts",
+      "source": "HN",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+    },
+    {
+      "keyword": "Abandonment of safe medical advice by LLMs under patient ...",
+      "traffic": "119 pts",
+      "source": "HN",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    },
+    {
+      "keyword": "A Year of GrapheneOS",
+      "traffic": "26 pts",
+      "source": "HN",
+      "url": "https://mossward.li/articles/a-year-of-grapheneos/"
+    },
+    {
+      "keyword": "150 Years of the Telephone",
+      "traffic": "114 pts",
+      "source": "HN",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
+    },
+    {
+      "keyword": "C-Portify: USB-B to USB-C conversion kit",
+      "traffic": "246 pts",
+      "source": "HN",
+      "url": "https://github.com/1c3d1v3r/C-Portify"
+    },
+    {
+      "keyword": "World's largest telescope dome perform its first half-turn",
+      "traffic": "143 pts",
+      "source": "HN",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
+    },
+    {
+      "keyword": "I Built a Ruby Compiler",
+      "traffic": "169 pts",
+      "source": "HN",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+    },
+    {
+      "keyword": "Ask HN: When was last time AI answered you honestly \"I Do...",
+      "traffic": "29 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=51060903"
+    },
+    {
+      "keyword": "Leonard Bernstein – What is a Melody? [video]",
+      "traffic": "151 pts",
+      "source": "HN",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I"
+    },
+    {
+      "keyword": "Challenging projects every programmer should try (2019)",
+      "traffic": "226 pts",
+      "source": "HN",
+      "url": "https://austinhenley.com/blog/challengingprojects.html"
+    },
+    {
+      "keyword": "Bookworm is a 3D PDF reader",
+      "traffic": "56 pts",
+      "source": "HN",
+      "url": "https://github.com/resarytrew/bookworm"
+    },
+    {
+      "keyword": "In-browser STM32 bare metal Arduino-like IDE",
+      "traffic": "61 pts",
+      "source": "HN",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"
+    },
+    {
+      "keyword": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "traffic": "38 pts",
+      "source": "HN",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0"
+    },
+    {
+      "keyword": "Shellvetica",
+      "traffic": "1467 pts",
+      "source": "HN",
+      "url": "https://eieio.games/shellvetica/"
+    },
+    {
+      "keyword": "Open-source AI backers are organizing for a Washington fight",
+      "traffic": "1978 pts",
+      "source": "HN",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
+    {
+      "keyword": "Ask HN: Does Anthropic use opted-out Claude traces to bui...",
+      "traffic": "334 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
+      "keyword": "Post-Millennium Problem 1",
+      "traffic": "160 pts",
+      "source": "HN",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+    },
+    {
+      "keyword": "A V.92 software modem that connects to real modems, plus ...",
+      "traffic": "98 pts",
+      "source": "HN",
+      "url": "https://github.com/D-Modem"
+    },
+    {
+      "keyword": "The Teletext Museum",
+      "traffic": "83 pts",
+      "source": "HN",
+      "url": "https://teletext.mb21.co.uk/"
+    },
+    {
+      "keyword": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS ...",
+      "traffic": "206 pts",
+      "source": "HN",
+      "url": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "keyword": "Anthropic employee confirms Opus 5.6's paranoia about rul...",
+      "traffic": "422 pts",
+      "source": "HN",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    },
+    {
+      "keyword": "Ladybird 2026.52.0 (alpha); password manager improvements...",
+      "traffic": "200 pts",
+      "source": "HN",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
+    },
+    {
+      "keyword": "Anacron was backdoored, what now",
+      "traffic": "284 pts",
+      "source": "HN",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+    },
+    {
+      "keyword": "How Google builds a data center supply chain AI platform ...",
+      "traffic": "76 pts",
+      "source": "HN",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    },
+    {
+      "keyword": "OpenPOL: An open project to build an AI that belongs to e...",
+      "traffic": "11 pts",
+      "source": "HN",
+      "url": "https://github.com/openpol-world/openpol"
+    },
+    {
+      "keyword": "Found a backdoor on my NixOS laptop",
+      "traffic": "616 pts",
+      "source": "HN",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+    },
+    {
+      "keyword": "London's facial recognition cameras blur the lines betwee...",
+      "traffic": "73 pts",
+      "source": "HN",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
+    },
+    {
+      "keyword": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "traffic": "48 pts",
+      "source": "HN",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html"
+    },
+    {
+      "keyword": "Hy4.1 Flash",
+      "traffic": "182 pts",
+      "source": "HN",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+    },
+    {
+      "keyword": "Show HN: Rogue – Edit open-weight language models without...",
+      "traffic": "84 pts",
+      "source": "HN",
+      "url": "https://github.com/italianconcerto/roguelm"
+    },
+    {
+      "keyword": "Hardening Neural Networks for Space",
+      "traffic": "38 pts",
+      "source": "HN",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    }
+  ]
+}
