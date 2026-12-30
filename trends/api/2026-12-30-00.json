@@ -1,0 +1,615 @@
+{
+  "timestamp": "2026-12-30-00",
+  "date": "2026-12-30",
+  "slot": "00",
+  "generated": "2026-12-30T01:04:21.365Z",
+  "count": 100,
+  "sources": [
+    "X",
+    "Wiki",
+    "TikTok",
+    "HN"
+  ],
+  "trends": [
+    {
+      "keyword": "Draymond",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Draymond"
+    },
+    {
+      "keyword": "Schumer",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Schumer"
+    },
+    {
+      "keyword": "Clemson",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Clemson"
+    },
+    {
+      "keyword": "#PopTartsBowl",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23PopTartsBowl"
+    },
+    {
+      "keyword": "Minchey",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Minchey"
+    },
+    {
+      "keyword": "Warriors",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Warriors"
+    },
+    {
+      "keyword": "Dabo",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Dabo"
+    },
+    {
+      "keyword": "Steph",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Steph"
+    },
+    {
+      "keyword": "Wizards",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Wizards"
+    },
+    {
+      "keyword": "Oklahoma State",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Oklahoma%20State"
+    },
+    {
+      "keyword": "Paul Pierce",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Paul%20Pierce"
+    },
+    {
+      "keyword": "Stein",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Stein"
+    },
+    {
+      "keyword": "Anthony Davis",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Anthony%20Davis"
+    },
+    {
+      "keyword": "Foreign Relations",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Foreign%20Relations"
+    },
+    {
+      "keyword": "Shield of the Americas",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Shield%20of%20the%20Americas"
+    },
+    {
+      "keyword": "South Carolina",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=South%20Carolina"
+    },
+    {
+      "keyword": "Caleb Hawkins",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Caleb%20Hawkins"
+    },
+    {
+      "keyword": "Andre Miller",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Andre%20Miller"
+    },
+    {
+      "keyword": "Trent Pearman",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Trent%20Pearman"
+    },
+    {
+      "keyword": "Tucson International Airport",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Tucson%20International%20Airport"
+    },
+    {
+      "keyword": "Norfolk State",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Norfolk%20State"
+    },
+    {
+      "keyword": "Eli Manning",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Eli%20Manning"
+    },
+    {
+      "keyword": "Mar-a-Lago",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mar-a-Lago"
+    },
+    {
+      "keyword": "Rashad McCants",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Rashad%20McCants"
+    },
+    {
+      "keyword": "Kam Taylor",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Kam%20Taylor"
+    },
+    {
+      "keyword": "Phuket",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Phuket"
+    },
+    {
+      "keyword": "USA Today",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=USA%20Today"
+    },
+    {
+      "keyword": "Everton",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Everton"
+    },
+    {
+      "keyword": "Girlfriends",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Girlfriends"
+    },
+    {
+      "keyword": "Curry",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Curry"
+    },
+    {
+      "keyword": "Chad Morris",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Chad%20Morris"
+    },
+    {
+      "keyword": "Moesch",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Moesch"
+    },
+    {
+      "keyword": "Hanoi Jane",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Hanoi%20Jane"
+    },
+    {
+      "keyword": "Shane Beamer",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Shane%20Beamer"
+    },
+    {
+      "keyword": "Mudvayne",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Mudvayne"
+    },
+    {
+      "keyword": "Hall of Fame",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Hall%20of%20Fame"
+    },
+    {
+      "keyword": "East Carolina",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=East%20Carolina"
+    },
+    {
+      "keyword": "Alfred Morris",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Alfred%20Morris"
+    },
+    {
+      "keyword": "Palmer",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Palmer"
+    },
+    {
+      "keyword": "Alexandr Wang",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Alexandr%20Wang"
+    },
+    {
+      "keyword": "Big Ben",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Big%20Ben"
+    },
+    {
+      "keyword": "Two F-16",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Two%20F-16"
+    },
+    {
+      "keyword": "Matt Milano",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Matt%20Milano"
+    },
+    {
+      "keyword": "Tarasenko",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Tarasenko"
+    },
+    {
+      "keyword": "#OKSTvsCLEM",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=%23OKSTvsCLEM"
+    },
+    {
+      "keyword": "Golden State",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Golden%20State"
+    },
+    {
+      "keyword": "Invest White",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Invest%20White"
+    },
+    {
+      "keyword": "Hire White",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Hire%20White"
+    },
+    {
+      "keyword": "Gideon Davidson",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=Gideon%20Davidson"
+    },
+    {
+      "keyword": "LaNorris Sellers",
+      "traffic": "🔥",
+      "source": "X",
+      "url": "https://x.com/search?q=LaNorris%20Sellers"
+    },
+    {
+      "keyword": "A 26-year-old glibc bug that gives you root without a pas...",
+      "traffic": "678 pts",
+      "source": "HN",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "keyword": "Happy 17th Birthday to Krebsonsecurity.com",
+      "traffic": "82 pts",
+      "source": "HN",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    },
+    {
+      "keyword": "Ask HN: Best short but information dense books?",
+      "traffic": "261 pts",
+      "source": "HN",
+      "url": "https://news.ycombinator.com/item?id=51109767"
+    },
+    {
+      "keyword": "Unauthorized exfiltration from a testing environment",
+      "traffic": "1513 pts",
+      "source": "HN",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "keyword": "Why is everyone making the same game?",
+      "traffic": "241 pts",
+      "source": "HN",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+    },
+    {
+      "keyword": "Europe's Electricity, Live",
+      "traffic": "572 pts",
+      "source": "HN",
+      "url": "https://380kv.eu/"
+    },
+    {
+      "keyword": "Japan engineer behind QR code drew inspiration from Go bo...",
+      "traffic": "141 pts",
+      "source": "HN",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+    },
+    {
+      "keyword": "Building a joyful and extensive font-testing machine",
+      "traffic": "22 pts",
+      "source": "HN",
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
+    },
+    {
+      "keyword": "ConfusedTCP: Linux remote kernel memory corruption on def...",
+      "traffic": "149 pts",
+      "source": "HN",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "keyword": "A £6 radar motion sensor that detects people through a cl...",
+      "traffic": "63 pts",
+      "source": "HN",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    },
+    {
+      "keyword": "The next wave of software innovation will come from remov...",
+      "traffic": "84 pts",
+      "source": "HN",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+    },
+    {
+      "keyword": "We have forgotten that privacy is a means, not a goal [vi...",
+      "traffic": "143 pts",
+      "source": "HN",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    },
+    {
+      "keyword": "String operations are evil",
+      "traffic": "65 pts",
+      "source": "HN",
+      "url": "https://boppreh.com/strings"
+    },
+    {
+      "keyword": "1700 rave tapes uploaded to the Internet Archive",
+      "traffic": "346 pts",
+      "source": "HN",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+    },
+    {
+      "keyword": "Troomi: \"Military-grade security\" for kids, zero-grade se...",
+      "traffic": "95 pts",
+      "source": "HN",
+      "url": "https://pentester.ca/blog/troomi"
+    },
+    {
+      "keyword": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B...",
+      "traffic": "437 pts",
+      "source": "HN",
+      "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "keyword": "TexFont: A font that typesets LaTeX",
+      "traffic": "53 pts",
+      "source": "HN",
+      "url": "https://theblazehen.github.io/texfont/"
+    },
+    {
+      "keyword": "Langlands reciprocity for GL_n over number fields and Gra...",
+      "traffic": "289 pts",
+      "source": "HN",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "keyword": "EWM – Emacs Wayland Manager",
+      "traffic": "101 pts",
+      "source": "HN",
+      "url": "https://codeberg.org/ezemtsov/ewm"
+    },
+    {
+      "keyword": "Small, quirky, needy: building language models from scrat...",
+      "traffic": "235 pts",
+      "source": "HN",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    },
+    {
+      "keyword": "5.4M Solar Panels",
+      "traffic": "75 pts",
+      "source": "HN",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html"
+    },
+    {
+      "keyword": "Show HN: Trapman – Endless honeypot maze for AI attack ag...",
+      "traffic": "52 pts",
+      "source": "HN",
+      "url": "https://github.com/colombo-77/trapman"
+    },
+    {
+      "keyword": "Show HN: Windows 3.1 ported to WebAssembly, no emulator o...",
+      "traffic": "49 pts",
+      "source": "HN",
+      "url": "https://john-leitch.github.io/win31.html"
+    },
+    {
+      "keyword": "Scientists turned fish cells into lasers",
+      "traffic": "19 pts",
+      "source": "HN",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+    },
+    {
+      "keyword": "Using Merkle trees as a final line of defense and a chall...",
+      "traffic": "68 pts",
+      "source": "HN",
+      "url": "https://blog.magnolia-ca.eu/signer/"
+    },
+    {
+      "keyword": "How Postgres Gets Developed",
+      "traffic": "30 pts",
+      "source": "HN",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/"
+    },
+    {
+      "keyword": "Oooops they did it again",
+      "traffic": "9 pts",
+      "source": "HN",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6"
+    },
+    {
+      "keyword": "Show HN: Melbourne in 3D, with its real trams, trains and...",
+      "traffic": "63 pts",
+      "source": "HN",
+      "url": "https://melb.now/"
+    },
+    {
+      "keyword": "Lotus 1-2-3 R3 copy protection",
+      "traffic": "9 pts",
+      "source": "HN",
+      "url": "https://www.os2museum.com/wp/lotus-1-2-3-r3-copy-protection/"
+    },
+    {
+      "keyword": "REMspace founder Michael Raduga's experiments with lucid ...",
+      "traffic": "28 pts",
+      "source": "HN",
+      "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/"
+    },
+    {
+      "keyword": "NTP Pool: Overserved and underserved countries",
+      "traffic": "39 pts",
+      "source": "HN",
+      "url": "https://news.ntppool.org/2026/12/country-capacity/"
+    },
+    {
+      "keyword": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "traffic": "138 pts",
+      "source": "HN",
+      "url": "https://github.com/kpdyer/dualcoll"
+    },
+    {
+      "keyword": "Terry A. Davis",
+      "traffic": "118 pts",
+      "source": "HN",
+      "url": "https://en.wikipedia.org/wiki/Terry_A._Davis"
+    },
+    {
+      "keyword": "A rare look inside the shuttered San Francisco Centre mall",
+      "traffic": "93 pts",
+      "source": "HN",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
+    },
+    {
+      "keyword": "Building a Statically Typed Shell",
+      "traffic": "27 pts",
+      "source": "HN",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
+    },
+    {
+      "keyword": "Discovery of auroral radio emission from the exoplanet β ...",
+      "traffic": "62 pts",
+      "source": "HN",
+      "url": "https://arxiv.org/abs/2609.16720"
+    },
+    {
+      "keyword": "Times the US military tried to shoot down the planet Venus",
+      "traffic": "324 pts",
+      "source": "HN",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+    },
+    {
+      "keyword": "Rust with Fast Iteration",
+      "traffic": "8 pts",
+      "source": "HN",
+      "url": "https://github.com/stefanpenner/carnage"
+    },
+    {
+      "keyword": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "traffic": "108 pts",
+      "source": "HN",
+      "url": "https://github.com/kklemon/gpucc"
+    },
+    {
+      "keyword": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "traffic": "112 pts",
+      "source": "HN",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS"
+    },
+    {
+      "keyword": "Google pranksters trick tourists into visiting 'puddle' i...",
+      "traffic": "40 pts",
+      "source": "HN",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester"
+    },
+    {
+      "keyword": "I'm starting to feel like I need a lawyer present when ta...",
+      "traffic": "895 pts",
+      "source": "HN",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+    },
+    {
+      "keyword": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "traffic": "134 pts",
+      "source": "HN",
+      "url": "https://iamtechartist.com/medical-imaging/"
+    },
+    {
+      "keyword": "Why Anthropic is a bad company",
+      "traffic": "615 pts",
+      "source": "HN",
+      "url": "https://osano.ai/words/anthropic-is-evil"
+    },
+    {
+      "keyword": "Simulation of Gravitation",
+      "traffic": "16 pts",
+      "source": "HN",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/"
+    },
+    {
+      "keyword": "The only way that math will survive is by becoming an exp...",
+      "traffic": "28 pts",
+      "source": "HN",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html"
+    },
+    {
+      "keyword": "The UK Hoover free flights promotion of 1992",
+      "traffic": "12 pts",
+      "source": "HN",
+      "url": "https://en.wikipedia.org/wiki/Hoover_free_flights_promotion"
+    },
+    {
+      "keyword": "Why you can't have more than 2,322,868 similarly‐named fi...",
+      "traffic": "22 pts",
+      "source": "HN",
+      "url": "https://dreamstation.systems/personal/win83names.html"
+    },
+    {
+      "keyword": "Unbricking a Fiio Echo Mini",
+      "traffic": "26 pts",
+      "source": "HN",
+      "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/"
+    },
+    {
+      "keyword": "What is \"Glistening Summit\"? Evidence of more fingerprint...",
+      "traffic": "181 pts",
+      "source": "HN",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
+    }
+  ]
+}
